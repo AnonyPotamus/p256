@@ -1,0 +1,17 @@
+# Build output
+/dist/
+/p256audit
+/p256audit.exe
+*.test
+*.out
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit secrets
+.env
+.env.*
+*.key
